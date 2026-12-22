@@ -2,9 +2,9 @@
 
 ## contacts.csv
 
-~2,087 enriched LinkedIn connections of [Henry Allen](https://linkedin.com/in/henryallen), founder of Vultur.
+~2,087 enriched LinkedIn connections of [Henry Allen](https://linkedin.com/in/henryallen), founder of Custard.
 
-Each row is a LinkedIn contact with enriched profile data including work history, education, skills, and availability signals. The data was exported from Vultur's internal database.
+Each row is a LinkedIn contact with enriched profile data including work history, education, skills, and availability signals. The data was exported from Custard's internal database.
 
 ### Columns
 

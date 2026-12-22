@@ -1,8 +1,8 @@
-# Vultur — Take-Home Assessment
+# Custard — Take-Home Assessment
 
 ## Overview
 
-Build a candidate-role matching tool for [Vultur](https://vultur.ai). You have **~2,000 enriched LinkedIn contacts** and a **live job board to scrape**. Design a scoring algorithm that ranks candidates against roles, then build a UI to explore the results.
+Build a candidate-role matching tool for [Custard](https://heycustard.com). You have **~2,000 enriched LinkedIn contacts** and a **live job board to scrape**. Design a scoring algorithm that ranks candidates against roles, then build a UI to explore the results.
 
 **Time budget:** 2–3 hours
 **Stack:** Next.js + Tailwind CSS (starter included)
@@ -85,7 +85,7 @@ Build an interface that lets a user:
 - Browse the job roles
 - View ranked candidates for a selected role
 - See a score breakdown explaining **why** each candidate matched
-- Use the Vultur logo (provided in `/public/logos/`) in the header
+- Use the Custard logo (provided in `/public/logos/`) in the header
 
 Beyond these requirements, the UI is yours to design. Prioritize clarity and usability.
 
@@ -109,7 +109,7 @@ Beyond these requirements, the UI is yours to design. Prioritize clarity and usa
 - Visual score breakdowns (charts, bars, color coding)
 - Candidate detail view with full profile
 - Export or shortlist functionality
-- Dark mode using Vultur brand colors
+- Dark mode using Custard brand colors
 
 ---
 
@@ -122,6 +122,6 @@ Beyond these requirements, the UI is yours to design. Prioritize clarity and usa
 
 ## Brand Assets
 
-Vultur logos are in `/public/logos/`. Use the ember (orange) or black variant.
+Custard logos are in `/public/logos/`. Use the ink lockup on a light background.
 
 Brand color (Ember): `#CD5700`
