@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Vultur — Candidate Matcher",
+  title: "Custard — Candidate Matcher",
   description: "Take-home assessment: build a candidate-role matching tool",
 };
 
@@ -19,8 +19,8 @@ export default function RootLayout({
       <body className={`${inter.className} antialiased`}>
         <header className="border-b border-neutral-200 px-6 py-4">
           <img
-            src="/logos/vultur-primary-black.svg"
-            alt="Vultur"
+            src="/logos/custard-lockup.svg"
+            alt="Custard"
             className="h-7 w-auto"
           />
         </header>
